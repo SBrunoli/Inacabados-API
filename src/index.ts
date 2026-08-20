@@ -1,3 +1,4 @@
+import "dotenv/config";
 import express from "express";
 import cors from "cors";
 import db from "./db";
@@ -6,33 +7,39 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-app.get("/projects", (req, res) => {
-  const projects = db.prepare("SELECT * FROM projects").all();
-  res.json(projects);
+app.get("/projects", async (req, res) => {
+  const result = await db.execute("SELECT * FROM projects");
+  res.json(result.rows);
 });
 
-app.get("/projects/:id", (req, res) => {
-  const project = db
-    .prepare("SELECT * FROM projects WHERE id = ?")
-    .get(req.params.id);
-  if (!project) return res.status(404).json({ error: "Não encontrado" });
-  res.json(project);
+app.get("/projects/:id", async (req, res) => {
+  const result = await db.execute({
+    sql: "SELECT * FROM projects WHERE id = ?",
+    args: [req.params.id],
+  });
+  if (result.rows.length === 0)
+    return res.status(404).json({ error: "Não encontrado" });
+  res.json(result.rows[0]);
 });
 
-app.post("/projects", (req, res) => {
+app.post("/projects", async (req, res) => {
   const { title, category, progress, stopped, author, reason } = req.body;
-  const stmt = db.prepare(`
-    INSERT INTO projects (title, category, progress, stopped, author, reason)
-    VALUES (?, ?, ?, ?, ?, ?)
-  `);
-  const info = stmt.run(title, category, progress, stopped, author, reason);
-  const newProject = db
-    .prepare("SELECT * FROM projects WHERE id = ?")
-    .get(info.lastInsertRowid);
-  res.status(201).json(newProject);
+  const info = await db.execute({
+    sql: `INSERT INTO projects (title, category, progress, stopped, author, reason)
+          VALUES (?, ?, ?, ?, ?, ?)`,
+    args: [title, category, progress, stopped, author, reason],
+  });
+  if (info.lastInsertRowid === undefined)
+    return res.status(500).json({ error: "Falha ao criar projeto" });
+
+  const newProject = await db.execute({
+    sql: "SELECT * FROM projects WHERE id = ?",
+    args: [info.lastInsertRowid.toString()],
+  });
+  res.status(201).json(newProject.rows[0]);
 });
 
-app.patch("/projects/:id", (req, res) => {
+app.patch("/projects/:id", async (req, res) => {
   const fields = req.body;
   const keys = Object.keys(fields);
   if (keys.length === 0)
@@ -41,25 +48,29 @@ app.patch("/projects/:id", (req, res) => {
   const setClause = keys.map((k) => `${k} = ?`).join(", ");
   const values = keys.map((k) => fields[k]);
 
-  db.prepare(`UPDATE projects SET ${setClause} WHERE id = ?`).run(
-    ...values,
-    req.params.id,
-  );
+  await db.execute({
+    sql: `UPDATE projects SET ${setClause} WHERE id = ?`,
+    args: [...values, req.params.id],
+  });
 
-  const updated = db
-    .prepare("SELECT * FROM projects WHERE id = ?")
-    .get(req.params.id);
-  res.json(updated);
+  const updated = await db.execute({
+    sql: "SELECT * FROM projects WHERE id = ?",
+    args: [req.params.id],
+  });
+  res.json(updated.rows[0]);
 });
 
-app.delete("/projects/:id", (req, res) => {
-  db.prepare("DELETE FROM projects WHERE id = ?").run(req.params.id);
+app.delete("/projects/:id", async (req, res) => {
+  await db.execute({
+    sql: "DELETE FROM projects WHERE id = ?",
+    args: [req.params.id],
+  });
   res.status(204).send();
 });
 
-app.get("/categories", (req, res) => {
-  const categories = db.prepare("SELECT * FROM categories").all();
-  res.json(categories);
+app.get("/categories", async (req, res) => {
+  const result = await db.execute("SELECT * FROM categories");
+  res.json(result.rows);
 });
 
 const PORT = process.env.PORT || 3000;
