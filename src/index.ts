@@ -4,7 +4,9 @@ import cors from "cors";
 import db from "./db";
 
 const app = express();
-app.use(cors({ origin: "https://projeto-inacabados.vercel.app" }));
+app.use(cors({
+  origin: process.env.CORS_ORIGIN?.split(',') ?? []
+}));
 app.use(express.json());
 
 app.get("/projects", async (req, res) => {
