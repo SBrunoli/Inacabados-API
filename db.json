@@ -2,227 +2,311 @@
   "projects": [
     {
       "id": 1,
-      "title": "API de receitas com IA",
+      "title": "Dashboard de controle financeiro",
       "category": "codigo",
       "progress": 68,
-      "stopped": "há 1 ano e 3 meses",
-      "author": "Marina T.",
-      "reason": "Travei tentando lidar com autenticação e perdi o ritmo."
+      "stopped": "há 4 meses",
+      "author": "Lucas M.",
+      "reason": "Consegui terminar a parte visual, mas travei na implementação da autenticação."
     },
     {
       "id": 2,
-      "title": "Cadeira de balanço em cedro",
-      "category": "marcenaria",
-      "progress": 40,
+      "title": "Aplicativo de hábitos",
+      "category": "codigo",
+      "progress": 42,
       "stopped": "há 8 meses",
-      "author": "Diego R.",
-      "reason": "Faltou a curva do encosto — não tinha a ferramenta certa."
+      "author": "Marina T.",
+      "reason": "Comecei a trabalhar e acabei deixando o projeto de lado."
     },
     {
       "id": 3,
-      "title": "O Silêncio das Cigarras",
-      "category": "escrita",
-      "progress": 82,
-      "stopped": "há 2 anos",
-      "author": "Helena V.",
-      "reason": "Cheguei no penúltimo capítulo e não soube como terminar."
+      "title": "Portfólio para desenvolvedor",
+      "category": "codigo",
+      "progress": 76,
+      "stopped": "há 2 meses",
+      "author": "Gabriel R.",
+      "reason": "Fiquei preso tentando decidir como organizar os projetos."
     },
     {
       "id": 4,
-      "title": "Jardim vertical de temperos",
-      "category": "jardim",
-      "progress": 25,
-      "stopped": "há 5 meses",
-      "author": "Otávio P.",
-      "reason": "Mudei de apartamento antes de montar a irrigação."
+      "title": "Sistema de gerenciamento de tarefas",
+      "category": "codigo",
+      "progress": 51,
+      "stopped": "há 1 ano",
+      "author": "Pedro A.",
+      "reason": "A ideia cresceu demais e ficou difícil continuar sozinho."
     },
     {
       "id": 5,
-      "title": "EP de 5 faixas lo-fi",
-      "category": "musica",
-      "progress": 55,
-      "stopped": "há 1 ano",
-      "author": "Bea K.",
-      "reason": "Gravei tudo, mas nunca fiz a mixagem final."
+      "title": "Blog sobre desenvolvimento",
+      "category": "escrita",
+      "progress": 63,
+      "stopped": "há 5 meses",
+      "author": "Rafael C.",
+      "reason": "Escrevi os primeiros artigos, mas perdi a frequência de publicação."
     },
     {
       "id": 6,
-      "title": "Vestido de festa junina",
-      "category": "costura",
-      "progress": 90,
-      "stopped": "há 3 meses",
-      "author": "Sueli M.",
-      "reason": "Só faltava a barra e o forro — perdi o prazo da festa."
+      "title": "Contos sobre uma cidade futurista",
+      "category": "escrita",
+      "progress": 37,
+      "stopped": "há 9 meses",
+      "author": "Ana L.",
+      "reason": "Criei o universo e alguns personagens, mas nunca consegui terminar a história."
     },
     {
       "id": 7,
-      "title": "Robô seguidor de linha",
-      "category": "codigo",
-      "progress": 33,
+      "title": "Newsletter sobre tecnologia",
+      "category": "escrita",
+      "progress": 54,
       "stopped": "há 6 meses",
-      "author": "Kaique F.",
-      "reason": "O sensor chegou errado e o projeto esfriou."
+      "author": "Bruno S.",
+      "reason": "A rotina ficou apertada e parei de produzir novos conteúdos."
     },
     {
       "id": 8,
-      "title": "Estante flutuante de nogueira",
-      "category": "marcenaria",
-      "progress": 15,
-      "stopped": "há 1 ano e 8 meses",
-      "author": "Ana Lu.",
-      "reason": "Cortei as tábuas e nunca liguei a lixadeira de novo."
+      "title": "Álbum de músicas eletrônicas",
+      "category": "musica",
+      "progress": 72,
+      "stopped": "há 7 meses",
+      "author": "Daniel K.",
+      "reason": "Quatro faixas ficaram prontas, mas não consegui finalizar as últimas."
     },
     {
       "id": 9,
-      "title": "Clone do Spotify em React",
-      "category": "codigo",
-      "progress": 71,
-      "stopped": "há 4 meses",
-      "author": "Rafael S.",
-      "reason": "Comecei um emprego novo e o projeto pessoal ficou de lado."
+      "title": "Trilha sonora para um jogo",
+      "category": "musica",
+      "progress": 46,
+      "stopped": "há 1 ano",
+      "author": "Felipe N.",
+      "reason": "O desenvolvimento do jogo parou e a trilha acabou ficando sem propósito."
     },
     {
       "id": 10,
-      "title": "Extensão de Chrome para produtividade",
-      "category": "codigo",
-      "progress": 20,
-      "stopped": "há 2 anos e 1 mês",
-      "author": "Priscila N.",
-      "reason": "Descobri que já existia algo parecido e desanimei."
+      "title": "EP de músicas lo-fi",
+      "category": "musica",
+      "progress": 61,
+      "stopped": "há 3 meses",
+      "author": "Julia P.",
+      "reason": "Tenho várias ideias gravadas, mas ainda não consegui transformar todas em faixas completas."
     },
     {
       "id": 11,
-      "title": "Mesa de centro com pallets",
-      "category": "marcenaria",
-      "progress": 60,
-      "stopped": "há 1 ano",
-      "author": "Fernando A.",
-      "reason": "A lixa que eu precisava nunca chegou e esqueci do projeto na garagem."
+      "title": "Identidade visual para uma cafeteria",
+      "category": "design",
+      "progress": 84,
+      "stopped": "há 2 meses",
+      "author": "Camila F.",
+      "reason": "O conceito estava praticamente pronto, mas o cliente acabou desistindo do projeto."
     },
     {
       "id": 12,
-      "title": "Caixa de ferramentas em carvalho",
-      "category": "marcenaria",
-      "progress": 78,
-      "stopped": "há 2 meses",
-      "author": "Camila D.",
-      "reason": "Faltavam só as dobradiças, mas mudei de cidade antes de terminar."
+      "title": "Redesign de aplicativo de música",
+      "category": "ui-ux",
+      "progress": 58,
+      "stopped": "há 5 meses",
+      "author": "Thiago V.",
+      "reason": "Fiz os principais fluxos, mas não consegui finalizar os protótipos."
     },
     {
       "id": 13,
-      "title": "Romance 'As Marés de Setembro'",
-      "category": "escrita",
-      "progress": 45,
-      "stopped": "há 3 anos",
-      "author": "Leonardo M.",
-      "reason": "Perdi o fio da história no meio do segundo ato."
+      "title": "Landing page para uma startup",
+      "category": "design",
+      "progress": 73,
+      "stopped": "há 6 meses",
+      "author": "Beatriz R.",
+      "reason": "A empresa mudou a proposta antes que eu terminasse o projeto."
     },
     {
       "id": 14,
-      "title": "Zine sobre plantas urbanas",
-      "category": "escrita",
-      "progress": 95,
-      "stopped": "há 1 mês",
-      "author": "Yasmin C.",
-      "reason": "Só falta revisar a última página, mas travei no perfeccionismo."
+      "title": "Sistema visual para uma marca de roupas",
+      "category": "design",
+      "progress": 49,
+      "stopped": "há 10 meses",
+      "author": "Henrique D.",
+      "reason": "Criei o conceito inicial, mas não avancei para as aplicações da identidade."
     },
     {
       "id": 15,
-      "title": "Blog pessoal sobre viagens de trem",
-      "category": "escrita",
-      "progress": 30,
-      "stopped": "há 7 meses",
-      "author": "Gustavo R.",
-      "reason": "Escrevi três posts e perdi o hábito de continuar."
+      "title": "Coleção de ilustrações digitais",
+      "category": "ilustracao",
+      "progress": 67,
+      "stopped": "há 4 meses",
+      "author": "Sofia M.",
+      "reason": "Comecei uma série de ilustrações, mas perdi a motivação depois de algumas peças."
     },
     {
       "id": 16,
-      "title": "Horta suspensa de garrafas PET",
-      "category": "jardim",
-      "progress": 50,
-      "stopped": "há 9 meses",
-      "author": "Isabela F.",
-      "reason": "As mudas morreram no inverno e não tive coragem de recomeçar."
+      "title": "Livro ilustrado infantil",
+      "category": "ilustracao",
+      "progress": 41,
+      "stopped": "há 1 ano",
+      "author": "Laura G.",
+      "reason": "A história estava pronta, mas ilustrar todas as páginas levou mais tempo do que imaginei."
     },
     {
       "id": 17,
-      "title": "Composteira caseira no quintal",
-      "category": "jardim",
-      "progress": 65,
-      "stopped": "há 4 meses",
-      "author": "Thiago B.",
-      "reason": "Comecei a dar cheiro ruim e parei pra pesquisar o que fiz errado."
+      "title": "Concept art de personagens",
+      "category": "arte",
+      "progress": 79,
+      "stopped": "há 3 meses",
+      "author": "André P.",
+      "reason": "Desenvolvi vários personagens, mas não consegui criar um projeto para reuni-los."
     },
     {
       "id": 18,
-      "title": "Jardim de suculentas na varanda",
-      "category": "jardim",
-      "progress": 10,
-      "stopped": "há 1 ano e 2 meses",
-      "author": "Renata L.",
-      "reason": "Comprei os vasos e nunca cheguei a plantar nada."
+      "title": "Cidade futurista em arte digital",
+      "category": "arte",
+      "progress": 55,
+      "stopped": "há 8 meses",
+      "author": "Matheus B.",
+      "reason": "O projeto começou como um estudo e acabou ficando muito maior do que eu esperava."
     },
     {
       "id": 19,
-      "title": "Álbum acústico de covers",
-      "category": "musica",
-      "progress": 38,
-      "stopped": "há 1 ano e 5 meses",
-      "author": "Pedro H.",
-      "reason": "O violão desafinou de vez e nunca levei pro conserto."
+      "title": "Série de pôsteres minimalistas",
+      "category": "arte",
+      "progress": 62,
+      "stopped": "há 6 meses",
+      "author": "Isabela C.",
+      "reason": "Terminei alguns pôsteres, mas não consegui manter a mesma proposta visual."
     },
     {
       "id": 20,
-      "title": "Trilha sonora para curta-metragem",
-      "category": "musica",
-      "progress": 72,
-      "stopped": "há 5 meses",
-      "author": "Juliana O.",
-      "reason": "O diretor do curta sumiu e o projeto ficou parado junto."
+      "title": "Documentário sobre artistas independentes",
+      "category": "video",
+      "progress": 34,
+      "stopped": "há 1 ano e 2 meses",
+      "author": "Caio R.",
+      "reason": "Consegui gravar algumas entrevistas, mas a edição acabou ficando parada."
     },
     {
       "id": 21,
-      "title": "Podcast sobre música brasileira",
-      "category": "musica",
-      "progress": 22,
-      "stopped": "há 10 meses",
-      "author": "Vinícius T.",
-      "reason": "Gravei o piloto e travei na edição de áudio."
+      "title": "Curta-metragem de ficção científica",
+      "category": "video",
+      "progress": 47,
+      "stopped": "há 9 meses",
+      "author": "Eduardo L.",
+      "reason": "O roteiro estava pronto, mas não consegui reunir a equipe para continuar as gravações."
     },
     {
       "id": 22,
-      "title": "Bolsa de retalhos de jeans",
-      "category": "costura",
+      "title": "Canal de vídeos sobre tecnologia",
+      "category": "video",
       "progress": 58,
-      "stopped": "há 6 meses",
-      "author": "Débora S.",
-      "reason": "Errei o corte da alça e não tive paciência de refazer."
+      "stopped": "há 7 meses",
+      "author": "Victor H.",
+      "reason": "Gravei alguns vídeos, mas a edição consumia muito tempo."
     },
     {
       "id": 23,
-      "title": "Edredom de patchwork",
-      "category": "costura",
-      "progress": 35,
-      "stopped": "há 1 ano e 1 mês",
-      "author": "Cristina P.",
-      "reason": "É um projeto gigante e fui perdendo o fôlego aos poucos."
+      "title": "Sistema de identidade visual para uma startup",
+      "category": "design",
+      "progress": 57,
+      "stopped": "há 8 meses",
+      "author": "Nicolas F.",
+      "reason": "A ideia inicial mudou várias vezes e acabei deixando o projeto de lado."
     },
     {
       "id": 24,
-      "title": "Fantasia de carnaval sob medida",
-      "category": "costura",
-      "progress": 12,
-      "stopped": "há 3 meses",
-      "author": "Larissa G.",
-      "reason": "O carnaval passou antes de eu terminar e perdi a urgência."
+      "title": "Protótipo de uma rede social para artistas",
+      "category": "ui-ux",
+      "progress": 43,
+      "stopped": "há 10 meses",
+      "author": "Luiza A.",
+      "reason": "Criei os principais fluxos, mas não consegui chegar a uma versão final."
+    },
+    {
+      "id": 25,
+      "title": "Animação curta em 2D",
+      "category": "animacao",
+      "progress": 38,
+      "stopped": "há 1 ano",
+      "author": "João V.",
+      "reason": "A animação ficou mais trabalhosa do que eu imaginava."
+    },
+    {
+      "id": 26,
+      "title": "Vinheta animada para um canal",
+      "category": "animacao",
+      "progress": 69,
+      "stopped": "há 5 meses",
+      "author": "Letícia S.",
+      "reason": "A primeira versão ficou pronta, mas nunca finalizei os detalhes."
+    },
+    {
+      "id": 27,
+      "title": "Aplicativo de organização pessoal",
+      "category": "ui-ux",
+      "progress": 64,
+      "stopped": "há 4 meses",
+      "author": "Gustavo E.",
+      "reason": "Fiz os wireframes e o protótipo, mas não consegui validar a ideia com usuários."
+    },
+    {
+      "id": 28,
+      "title": "Dashboard para acompanhamento de estudos",
+      "category": "ui-ux",
+      "progress": 52,
+      "stopped": "há 6 meses",
+      "author": "Pedro H.",
+      "reason": "O projeto começou como um exercício de UX e acabou sendo abandonado."
+    },
+    {
+      "id": 29,
+      "title": "Pacote de ícones para aplicativos",
+      "category": "design",
+      "progress": 77,
+      "stopped": "há 2 meses",
+      "author": "Mariana K.",
+      "reason": "Criei a maior parte dos ícones, mas não consegui finalizar todas as variações."
+    },
+    {
+      "id": 30,
+      "title": "Jogo indie em pixel art",
+      "category": "codigo",
+      "progress": 29,
+      "stopped": "há 1 ano e 4 meses",
+      "author": "Renan T.",
+      "reason": "Comecei a desenvolver sozinho e percebi que precisaria de mais pessoas para terminar."
     }
   ],
   "categories": [
-    { "id": "codigo", "label": "Código" },
-    { "id": "marcenaria", "label": "Marcenaria" },
-    { "id": "escrita", "label": "Escrita" },
-    { "id": "jardim", "label": "Jardim" },
-    { "id": "musica", "label": "Música" },
-    { "id": "costura", "label": "Costura" }
-  ]
+  {
+    "id": "codigo",
+    "label": "Código"
+  },
+  {
+    "id": "design",
+    "label": "Design"
+  },
+  {
+    "id": "escrita",
+    "label": "Escrita"
+  },
+  {
+    "id": "musica",
+    "label": "Música"
+  },
+  {
+    "id": "arte",
+    "label": "Arte"
+  },
+  {
+    "id": "video",
+    "label": "Vídeo"
+  },
+  {
+    "id": "ilustracao",
+    "label": "Ilustração"
+  },
+  {
+    "id": "ui-ux",
+    "label": "UI/UX"
+  },
+  {
+    "id": "animacao",
+    "label": "Animação"
+  }
+]
 }
